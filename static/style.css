@@ -1,0 +1,197 @@
+body {
+    background: #eaf2fb;
+    font-family: Arial;
+}
+.title-ribbon{
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    text-align: center;
+
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    color: #ffffff;
+
+    padding: 14px 30px;
+    border-radius: 12px;
+
+    /* SHADOW FOR DEPTH */
+    box-shadow: 
+        0 6px 20px rgba(0,0,0,0.35);
+
+   
+
+    z-index: 10;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45); /* 👈 increase contrast */
+    z-index: -1;
+}
+
+
+.container {
+    width: 65%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    color: #0b5ed7;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0b5ed7;
+    color: white;
+    border: none;
+    margin-top: 15px;
+}
+
+.card {
+    background: #f5f9ff;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.event { border-left: 5px solid blue; }
+.exam { border-left: 5px solid red; }
+.holiday { border-left: 5px solid green; }
+.general { border-left: 5px solid gray; }
+
+.notify {
+    background: #d1e7dd;
+    padding: 10px;
+    border-radius: 5px;
+    color: #0f5132;
+    margin-bottom: 10px;
+}
+.alert {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.success {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* Login Page Background */
+
+body {
+    background-image: url("/static/images/bg-login.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container {
+    position: relative;
+}
+
+/* Logout Button */
+.login-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ========================
+   LOGIN BOX
+======================== */
+.login-box {
+    width: 450px;
+    padding: 30px 30px;
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+/* ========================
+   BACKGROUND IMAGE
+
+/* ========================
+   HEADING
+======================== */
+.login-box h2 {
+    color: #0b5ed7;
+    margin-bottom: 20px;
+}
+
+/* ========================
+   INPUTS
+======================== */
+.login-box input {
+    width: 100%;
+    height: 38px;
+    padding: 8px 10px;   
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 13px;     
+    background: #f8fbff;
+}
+/* ========================
+   BUTTON
+======================== */
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #0b5ed7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #084298;
+}
+.logout-btn {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    padding: 10px 20px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #b02a37;
+}
+
+

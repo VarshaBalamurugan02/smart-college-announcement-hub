@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Portal Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+       <div class="title-ribbon">
+    🎓 Kongunadu Arts and Science College Announcement Portal
+</div>
+
+<div class="login-wrapper">   <!-- NEW WRAPPER -->
+
+    <div class="login-box">
+
+        <!-- Background Image -->
+    
+
+        <h2>🎓 College Portal</h2>
+
+        {% with messages = get_flashed_messages(with_categories=true) %}
+          {% for category, message in messages %}
+            <div class="alert {{ category }}">{{ message }}</div>
+          {% endfor %}
+        {% endwith %}
+
+        <form method="POST" autocomplete="off">
+            <!-- trick to stop autofill -->
+            <input type="text" name="fakeuser" style="display:none">
+            <input type="password" name="fakepass" style="display:none">
+
+            <input type="text"
+                   name="username"
+                   placeholder="Username"
+                   required
+                   autocomplete="new-username">
+
+            <input type="password"
+                   name="password"
+                   placeholder="Password"
+                   required
+                   autocomplete="new-password">
+
+            <button type="submit">Login</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>

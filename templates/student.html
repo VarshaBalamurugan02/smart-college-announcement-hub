@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Logout Button (Top Right) -->
+    <a href="/logout" class="logout-btn">Logout</a>
+
+    <h1>🎓 Student Announcements</h1>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% for category, message in messages %}
+        <div class="alert {{ category }}">{{ message }}</div>
+      {% endfor %}
+    {% endwith %}
+
+    {% for a in announcements %}
+    <div class="card {{ a[2]|lower }}">
+        <h3>{{ a[1] }}</h3>
+        <p>{{ a[3] }}</p>
+        <small>{{ a[4] }}</small>
+    </div>
+    {% endfor %}
+
+</div>
+
+</body>
+</html>
